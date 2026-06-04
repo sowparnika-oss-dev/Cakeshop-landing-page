@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveCakes-business-page</title>
+    <!--Bootsrap 5 CDN-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<style>
+    .logo {
+        opacity: 0;
+        transform: translateY(40px);
+        animation: floatFade 3s infinite;
+    }
+
+    @keyframes floatFade {
+        0% {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        25% {
+            opacity: 1;
+            transform: translateY(0px);
+        }
+        70% {
+            opacity: 1;
+            transform: translateY(0px);
+        }
+        100% {
+            opacity: 0;
+            transform: translateY(-40px);
+        }
+    }
+    
+    .navbar-hover:hover {
+        color: white;
+        font-weight: bolder;
+        transition: 0.3s;
+        transform: scale(1.05);
+    }
+    .input-outline:focus {
+        outline: none !important;
+        box-shadow: none !important;
+        border-color: #ccc;
+    }
+</style>
+
+
+</head>
+<body class="bg-light">
+
+    <!--Header-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-info">
+    <div class="container-fluid ps-4 pb-1">
+        <a class="navbar-brand fw-bold fs-3 text-light logo " href="#home"><i class="bi bi-cake-fill"></i>CraveCakes</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="navMenu">
+           <ul class="navbar-nav ms-auto">
+            <li class="nav-item fw-bolder navbar-hover"><a class="nav-link" href="#home"><i class="bi bi-house-door-fill"></i>Home</a></li>
+            <li class="nav-item fw-bolder navbar-hover"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item fw-bolder navbar-hover"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item fw-bolder navbar-hover"><a class="nav-link" href="#contact"><i class="bi bi-person-lines-fill"></i>Contact</a></li>
+           </ul>
+        </div>
+   </div>
+ </nav>
+
+ <!--Hero section-->
+ <section class="text-white text-center d-flex align-items-center" id="home" style="background:url(images/cakeshopwebpage-bg.jpg) center/cover; height: 90vh;">
+   <div class="container">
+    <h1 class="display-3 fw-bold">Delicious cakes for Every Occasion</h1>
+    <p class="display-6">Freshly baked with love and creativity</p>
+    <button class="btn btn-outline-success fw-bolder btn-lg" onclick="orderNow()">Order Now</button>
+   </div>  
+</section>
+
+<!--Services section-->
+<section class="py-5" id="services">
+    <div class="container-fluid p-0 m-0 text-center">
+        <h2 class="mb-5 fw-bold text-info">Our Services</h2>
+
+        <div class="row g-0">
+            <div class="col-12 col-sm-6 col-md-3">
+                <!--Card 1-->
+                <div class="card border-0 shadow ">
+                    <img src="images/bithdaycake-img.jpg" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title text-info">Birthday Cakes</h5>
+                        <p>Custom cakes for unforgettable Birthdays.</p>
+                    </div>
+                </div>
+            </div>
+                <!--Card 2-->
+           <div class="col-12 col-sm-6 col-md-3">
+                <div class="card border-0 shadow">
+                    <img src="images/weddingcake-img.jpg" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title text-info">Wedding Cakes</h5>
+                        <p>Elegant cakes for your big day.</p>
+                    </div>
+                </div>
+            </div>
+                <!--Card 3-->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card border-0 shadow">
+                    <img src="images/cupcake-img2.jpg" class="card-img-top rounded" style="height: 505.63px">
+                    <div class="card-body">
+                        <h5 class="card-title text-info">Cup Cakes</h5>
+                        <p>Colorful and tasty mini treats.</p>
+                    </div>
+                </div>
+            </div>
+            <!--Card 4-->
+            <div class="col-12 col-sm-6 col-md-3">
+                <div class="card border-0 shadow ">
+                    <img src="images/themecake-img.jpg" class="card-img-top rounded">
+                    <div class="card-body">
+                        <h5 class="card-title text-info">Theme Cakes</h5>
+                        <p>Design your dream cake with us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--About section-->
+<section class="py-5" id="about">
+    <div class="container-fluid text-center">
+        <div class="row align-items-center">
+
+            <div class="col-12">
+                <img src="images/aboutus-img.jpg" style="height: 1000px; width: 100vw;" class="img-fluid rounded">
+            </div>
+            <div class="col-12 text-dark">
+                <h2 class="my-3 fw-bold text-info">About Us</h2>
+                <p>At CraveCakes, we create handcrafted cakes using the finest ingredients. Our mission is to make every celebration sweeter with our creative designs and delicious flavours.</p>
+                <a href="#" class="btn btn-success">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+<hr color="grey">
+<!--Contact-->
+<section class="py-5" id="contact">
+    <div class="container text-center">
+        <h2 class="fw-bold text-info mb-3">Contact Us</h2>
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <input type="text" class="form-control mb-3 input-outline" placeholder="Enter Your Name" id="name">
+                <input type="email" class="form-control mb-3 input-outline" placeholder="Enter Your Email" id="email">
+                <textarea class="form-control mb-3 input-outline" rows="4" placeholder="Message"></textarea>
+
+                <button class="btn btn-danger w-30" onclick="submitForm()">Send Message</button>
+
+            </div>
+        </div>
+    </div>
+</section> 
+
+<!--Footer-->
+<footer class="bg-info text-white text-center py-3">
+    <p class="mb-0">© 2026 CraveCakes | All Rights Reserved </p>
+</footer>
+
+
+<!--Bootstrap JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+        function orderNow() {
+            alert("🍰 Your Cake order request has been received!");
+        }
+
+        function submitForm() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+
+            if (name === "") {
+                alert("Please fill all your name");
+            } else if (email === "") {
+                alert ("please fill your email");
+            } else
+            alert ("Message Send Successfully");
+        };
+    </script>
+
+</body>
+</html>
